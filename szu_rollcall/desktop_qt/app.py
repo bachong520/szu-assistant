@@ -1,4 +1,4 @@
-"""PySide6 desktop dashboard for XMU Rollcall Bot."""
+"""参大助手 PySide6 桌面主窗口（深大畅课）。"""
 
 from __future__ import annotations
 

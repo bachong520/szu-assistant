@@ -155,7 +155,7 @@ class CoursewarePageMixin:
         select_all_button.setToolTip("选中当前课程下读取到的所有课件。")
         open_button = QPushButton("打开平台页面")
         choose_button = QPushButton("选择目录")
-        self.courseware_download_dir = QLineEdit(str(Path.home() / "Downloads" / "XMU-Courseware"))
+        self.courseware_download_dir = QLineEdit(str(Path.home() / "Downloads" / "SZU-Courseware"))
         actions.addWidget(download_button)
         actions.addWidget(cancel_button)
         actions.addWidget(select_all_button)
